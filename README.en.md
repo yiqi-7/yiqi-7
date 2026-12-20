@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="./README.md">🇨🇳 中文</a> · <a href="./README.en.md">🇬🇧 English</a>
+  <a href="./README.md">🇬🇧 English</a> · <a href="./README.zh-CN.md">🇨🇳 中文</a>
 </p>
 
 <h1 align="center">Hi, I'm Yiqi 👋</h1>
@@ -70,12 +70,12 @@
 ## GitHub at a glance
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yiqi-7&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Yiqi's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yiqi-7&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yiqi-7&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;rank_icon=github" alt="Yiqi's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yiqi-7&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=yiqi-7&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=yiqi-7&amp;hide_border=true&amp;theme=transparent" alt="GitHub contribution streak" />
 </p>
 
 ## Let's connect
