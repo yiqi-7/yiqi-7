@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Yiqi%20%7C%20Robotics%20%26%20AI&fontSize=34&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" alt="Yiqi profile header" />
-</div>
-
 <p align="center">
   <a href="./README.md">🇨🇳 中文</a> · <a href="./README.en.md">🇬🇧 English</a>
 </p>
